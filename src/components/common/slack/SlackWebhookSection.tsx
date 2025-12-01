@@ -136,11 +136,11 @@ export default function SlackbotSection(props: {
             <TextInput
               mt="sm"
               value={webhook}
-              placeholder="https://hooks.slack.com/services/..."
+              placeholder=""
               onChange={(event) => setWebhook(event.currentTarget.value)}
               error={
                 webhook &&
-                (webhook?.startsWith("https://hooks.slack.com/services/")
+                (webhook?.startsWith("")
                   ? false
                   : "Please enter a valid Slack Webhook URL")
               }
