@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@assets/*": ["src/assets/*"],
+      "@atoms/*": ["src/components/atoms/*"],
+      "@common/*": ["src/components/common/*"],
+      "@drawers/*": ["src/components/drawers/*"],
+      "@nav/*": ["src/components/nav/*"],
+      "@pages/*": ["src/components/pages/*"],
+      "@modals/*": ["src/components/modals/*"],
+      "@constants/*": ["src/constants/*"],
+      "@contexts/*": ["src/contexts/*"],
+      "@utils/*": ["src/utils/*"],
+      "@auth/*": ["src/auth/*"]
+    }
+  }
+}
